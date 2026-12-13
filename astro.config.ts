@@ -25,6 +25,20 @@ export default defineConfig({
   output: 'static',
   base: '/',
 
+  redirects: {
+    '/retired/semin': '/memorial/semin',
+    '/retired/bozhilina': '/memorial/bozhilina',
+    '/retired/gedymin': '/memorial/gedymin',
+    '/retired/kusov': '/memorial/kusov',
+    '/retired/novakovskii': '/memorial/novakovskii',
+    '/retired/salischev': '/memorial/salischev',
+    '/retired/serapinas': '/memorial/serapinas',
+    '/retired/serbenuk': '/memorial/serbenuk',
+    '/retired/shaforostov': '/memorial/shaforostov',
+    '/retired/sventek': '/memorial/sventek',
+    '/retired/zarutskaya': '/memorial/zarutskaya',
+  },
+
   integrations: [
     tailwind({
       applyBaseStyles: false,

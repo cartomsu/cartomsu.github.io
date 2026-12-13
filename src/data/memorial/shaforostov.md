@@ -4,7 +4,7 @@ slug: shaforostov
 branch: Лаборатория автоматизации в картографии
 ---
 
-![](~/assets/images/shvm.jpg)
+![](~/assets/images/memorial/shvm.jpg)
 
 Ведущий инженер
 

@@ -21,6 +21,10 @@ const aboutLinks = [
     text: 'С нами работали',
     href: getPermalink('/retired'),
   },
+  {
+    text: 'Мы помним',
+    href: getPermalink('/memorial'),
+  },
 ]
 
 const educationLinks = [

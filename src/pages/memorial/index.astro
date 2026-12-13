@@ -1,0 +1,17 @@
+---
+import { getCollection } from 'astro:content'
+import MarkdownLayout from '~/layouts/MarkdownLayout.astro'
+const memorial = await getCollection('memorial')
+---
+
+<MarkdownLayout frontmatter={{ title: 'Мы помним' }}>
+  {
+    memorial
+      .sort((a, b) => a.data.title.localeCompare(b.data.title))
+      .map((r) => (
+        <p>
+          <a href={`./memorial/${r.id}`}>{r.data.title}</a>
+        </p>
+      ))
+  }
+</MarkdownLayout>

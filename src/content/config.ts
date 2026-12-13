@@ -81,6 +81,14 @@ const retiredCollection = defineCollection({
   }),
 })
 
+const memorialCollection = defineCollection({
+  loader: glob({ pattern: ['*.md'], base: 'src/data/memorial' }),
+  schema: z.object({
+    title: z.string(),
+    branch: z.string().optional(),
+  }),
+})
+
 const coursesCollection = defineCollection({
   loader: glob({ pattern: ['*.md'], base: 'src/data/courses' }),
   schema: z.object({
@@ -132,6 +140,7 @@ export const collections = {
   post: postCollection,
   people: peopleCollection,
   retired: retiredCollection,
+  memorial: memorialCollection,
   courses: coursesCollection,
   goods: goodsCollection,
   telegram: telegramCollection,
