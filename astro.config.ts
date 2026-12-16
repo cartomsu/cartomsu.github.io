@@ -26,7 +26,7 @@ export default defineConfig({
   base: '/',
 
   redirects: {
-    '/retired/semin': '/memorial/semin',
+    '/people/semin': '/memorial/semin',
     '/retired/bozhilina': '/memorial/bozhilina',
     '/retired/gedymin': '/memorial/gedymin',
     '/retired/kusov': '/memorial/kusov',
